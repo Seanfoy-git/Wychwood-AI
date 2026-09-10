@@ -34,6 +34,7 @@ export const collections = {
   'case-studies': defineCollection({
     type: 'content',
     schema: base.extend({
+      order: z.number().optional(),
       client: z.string().optional(),
       industry: z.string().optional(),
       stage: z.string().optional(),

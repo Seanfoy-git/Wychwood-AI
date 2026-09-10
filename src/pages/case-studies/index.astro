@@ -4,7 +4,10 @@ import { getCollection } from "astro:content";
 
 const items = (await getCollection("case-studies"))
   .filter((x) => !x.data.draft)
-  .sort((a, b) => b.data.publishDate.valueOf() - a.data.publishDate.valueOf());
+  .sort((a, b) =>
+    (a.data.order ?? Number.MAX_SAFE_INTEGER) - (b.data.order ?? Number.MAX_SAFE_INTEGER) ||
+    b.data.publishDate.valueOf() - a.data.publishDate.valueOf()
+  );
 ---
 
 <BaseLayout

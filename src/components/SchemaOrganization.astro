@@ -9,24 +9,19 @@ type Props = {
 
 const { name = SITE.name, url = SITE.url, logoUrl = `${SITE.url}/og/default.png` } = Astro.props as Props;
 
-const orgId = `${url}#org`;
-const personId = `${url}#sean-foy`;
+const orgId = `${url}/#org`;
+const personId = `${url}/#sean-foy`;
 
 const data: any = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": `${url}#website`,
+      "@id": `${url}/#website`,
       url,
       name,
       description: "Execution discipline for scaling companies.",
-      publisher: { "@id": `${url}#org` },
-      potentialAction: {
-        "@type": "SearchAction",
-        target: { "@type": "EntryPoint", urlTemplate: `${url}/insights/` },
-        "query-input": "required name=search_term_string",
-      },
+      publisher: { "@id": orgId },
     },
     {
       "@type": "ProfessionalService",

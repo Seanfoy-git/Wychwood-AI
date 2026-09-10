@@ -40,7 +40,7 @@ const path = `/insights/${post.slug}/`;
   <main class="shell py-14">
     <div class="max-w-3xl">
       <p class="kicker">
-        {post.data.publishDate.toLocaleDateString('en-GB', { year: 'numeric', month: 'short', day: 'numeric' })}
+        {post.data.publishDate.toLocaleDateString('en-GB', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' })}
       </p>
       <h1 class="mt-3">{post.data.title}</h1>
       <p class="mt-4 text-lg text-[rgb(var(--text-muted))]">{post.data.description}</p>

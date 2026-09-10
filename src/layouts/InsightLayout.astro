@@ -19,10 +19,11 @@ const { frontmatter } = Astro.props;
 
           {frontmatter?.publishDate && (
             <p class="mt-3 kicker">
-              {new Date(frontmatter.publishDate).toLocaleDateString(undefined, {
+              {new Date(frontmatter.publishDate).toLocaleDateString("en-GB", {
                 year: "numeric",
                 month: "long",
                 day: "numeric",
+                timeZone: "UTC",
               })}
             </p>
           )}
