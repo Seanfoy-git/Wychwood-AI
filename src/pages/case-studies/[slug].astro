@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import { pageTitle } from "../../lib/site";
 import SchemaArticle from "../../components/SchemaArticle.astro";
 import SchemaBreadcrumb from "../../components/SchemaBreadcrumb.astro";
 import { getCollection, getEntry } from "astro:content";
@@ -27,8 +28,8 @@ const hasOutcomes = outcomes.length > 0;
 ---
 
 <BaseLayout
-  title={`${entry.data.title} — Case Study — Wychwood Partners`}
-  description={entry.data.description}
+  title={pageTitle(entry.data.seoTitle ?? entry.data.title)}
+  description={entry.data.seoDescription ?? entry.data.description}
   canonicalPath={path}
   ogType="article"
 >

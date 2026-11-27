@@ -6,7 +6,7 @@ export async function GET() {
   const posts = await getCollection('insights');
 
   return rss({
-    title: 'Wychwood Partners — Insights',
+    title: 'Wychwood Partners: Insights',
     description: 'Frameworks and practical notes on scaling execution.',
     site: SITE.url,
     items: posts

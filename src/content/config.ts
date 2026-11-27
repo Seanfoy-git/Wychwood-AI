@@ -7,6 +7,10 @@ const base = z.object({
   updatedDate: z.coerce.date().optional(),
   draft: z.boolean().default(false),
   tags: z.array(z.string()).default([]),
+  // Search-only overrides. The page keeps title and description as its visible
+  // headline and standfirst; these go in <title> and the meta description.
+  seoTitle: z.string().optional(),
+  seoDescription: z.string().optional(),
 });
 
 export const collections = {
@@ -28,6 +32,8 @@ export const collections = {
       frameworkName: z.string().optional(),
       summary: z.string().optional(),
       cta: z.string().optional(),
+      seoTitle: z.string().optional(),
+      seoDescription: z.string().optional(),
     }),
   }),
 

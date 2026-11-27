@@ -1,6 +1,8 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import SchemaBreadcrumb from "../../components/SchemaBreadcrumb.astro";
+import SchemaArticle from "../../components/SchemaArticle.astro";
+import { pageTitle } from "../../lib/site";
 import { getCollection, getEntry } from "astro:content";
 
 export async function getStaticPaths() {
@@ -17,11 +19,18 @@ const path = `/frameworks/${entry.slug}/`;
 ---
 
 <BaseLayout
-  title={`${entry.data.title} — Wychwood Partners`}
-  description={entry.data.description}
+  title={pageTitle(entry.data.seoTitle ?? entry.data.title)}
+  description={entry.data.seoDescription ?? entry.data.description}
   canonicalPath={path}
   ogType="article"
 >
+  <SchemaArticle
+    headline={entry.data.title}
+    description={entry.data.description}
+    urlPath={path}
+    datePublished={entry.data.publishDate}
+    authorName="Sean Foy"
+  />
   <SchemaBreadcrumb crumbs={[
     { name: "Home", href: "/" },
     { name: "Frameworks", href: "/frameworks/" },

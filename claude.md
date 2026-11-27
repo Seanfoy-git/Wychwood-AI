@@ -125,6 +125,11 @@ deployed on Vercel. Static-first, no backend.
 - The `#org` node is typed `Organization`, not `ProfessionalService`.
   ProfessionalService is a LocalBusiness subtype and Google then demands a
   street address. Services sit under `hasOfferCatalog`
+- `<title>` comes from `pageTitle()` in `src/lib/site.ts`: "X | Wychwood
+  Partners" if that fits in 60 characters, otherwise X alone. No em dash
+  separators. Collections accept optional `seoTitle` and `seoDescription`
+  for search only; the visible headline and standfirst stay as `title` and
+  `description`. Keep meta descriptions at 155 characters or fewer
 - Analytics is Cloudflare Web Analytics (cookieless), added November 2026.
   The domain is DNS-only on Cloudflare, so automatic injection cannot work
   and the beacon sits in `BaseLayout.astro`. The old Plausible tag is dead
