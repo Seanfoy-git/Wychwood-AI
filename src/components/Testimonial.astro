@@ -1,0 +1,16 @@
+---
+import type { Testimonial } from '../data/testimonials';
+type Props = { item: Testimonial; variant?: 'full' | 'pull' };
+const { item, variant = 'full' } = Astro.props;
+const text = variant === 'pull' && item.pullQuote ? item.pullQuote : item.quote;
+---
+
+<figure class="card p-6 md:p-8">
+  <blockquote class="text-base leading-relaxed text-[rgb(var(--text))] md:text-lg">
+    <p>{text}</p>
+  </blockquote>
+  <figcaption class="mt-5 text-sm text-[rgb(var(--text-muted))]">
+    <span class="font-semibold text-[rgb(var(--text))]">{item.name}</span>
+    <span class="mx-1" aria-hidden="true">·</span>{item.role}, {item.company}
+  </figcaption>
+</figure>

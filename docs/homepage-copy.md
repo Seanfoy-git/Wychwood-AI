@@ -208,9 +208,23 @@ The lead case study is now channel-conflict-online-fulfilment, order 1, live.
 It is the only proof point on the site that is a Wychwood engagement rather
 than a former employer, and the only one carrying a before and after number.
 
-**[SEAN]** Nothing on this site carries another person's voice. One line from
-a founder, a board member or a PE partner beats every paragraph above it.
-Worth asking two people this week.
+### Testimonials
+
+First one landed 10 September 2026, from Jimmy Douglas, Founder & CEO of
+Plug. It is live on /about and stored in `src/data/testimonials.ts`. Add
+more to that array and they appear wherever the component is used.
+
+The homepage rebuild should carry one, directly under the proof strip. Use
+the `pull` variant there, which shows only "He combines deep experience with
+a willingness to roll up his sleeves and do the work alongside you." The full
+quote stays on /about.
+
+Two rules on these. Store and display them verbatim, never edited to read
+better. And no `Review` schema: Google does not show review rich results for
+a business reviewing itself, and marking it up invites a manual action for
+nothing.
+
+Sean is chasing more.
 
 ---
 

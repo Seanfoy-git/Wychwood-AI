@@ -1,5 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import Testimonial from '../components/Testimonial.astro';
+import { TESTIMONIALS } from '../data/testimonials';
 ---
 <BaseLayout title="About — Wychwood Partners" description="Sean Foy is a fractional COO helping growth-stage companies build operational infrastructure, implement decision frameworks, and scale without chaos.">
   <main class="shell py-14">
@@ -81,6 +83,13 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         </p>
       </div>
     </div>
+
+    <section class="mt-16">
+      <h2 class="text-sm font-semibold">What clients say</h2>
+      <div class="mt-4 grid grid-cols-1 gap-6 md:grid-cols-2">
+        {TESTIMONIALS.map((item) => <Testimonial item={item} />)}
+      </div>
+    </section>
 
     <div class="mt-16 border-t border-[rgb(var(--border))] pt-8">
       <p class="text-sm font-semibold">Explore further</p>
