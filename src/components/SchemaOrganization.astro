@@ -24,7 +24,7 @@ const data: any = {
       publisher: { "@id": orgId },
     },
     {
-      "@type": "ProfessionalService",
+      "@type": "Organization",
       "@id": orgId,
       name,
       legalName: "Wychwood Partners LLC",
@@ -33,14 +33,18 @@ const data: any = {
       description:
         "Fractional COO and operating partner support for growth-stage and PE-backed businesses. Focused on operational control, cash visibility, and leadership cadence.",
       areaServed: ["United Kingdom", "United States", "Europe"],
-      serviceType: [
-        "Fractional COO",
-        "Interim COO",
-        "Operating Partner Support",
-        "Post-acquisition integration",
-        "Forecasting and cash visibility",
-        "Operating model and execution cadence"
-      ],
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Services",
+        itemListElement: [
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Fractional COO" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Interim COO" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Operating Partner Support" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Post-acquisition integration" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Forecasting and cash visibility" } },
+          { "@type": "Offer", itemOffered: { "@type": "Service", name: "Operating model and execution cadence" } }
+        ]
+      },
       founder: { "@id": personId },
       sameAs: [
         "https://www.linkedin.com/company/wychwood-partners/",

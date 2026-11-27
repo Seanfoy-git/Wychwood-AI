@@ -1,4 +1,5 @@
 {
+  "trailingSlash": true,
   "redirects": [
     {
       "source": "/concepts/",
@@ -7,6 +8,11 @@
     },
     {
       "source": "/concepts/operational-context-layer",
+      "destination": "/frameworks/operating-system/",
+      "permanent": true
+    },
+    {
+      "source": "/concepts/operational-context-layer/",
       "destination": "/frameworks/operating-system/",
       "permanent": true
     },

@@ -39,12 +39,8 @@ const {
       noIndex={noIndex}
     />
     <SchemaOrganization />
-    <!-- Privacy-friendly analytics by Plausible -->
-    <script is:inline async src="https://plausible.io/js/pa-PMlIjNULtp2BO3OqWWvJ6.js"></script>
-    <script is:inline>
-      window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
-      plausible.init()
-    </script>
+    <!-- Cloudflare Web Analytics (cookieless). Site is DNS-only on Cloudflare, so the beacon is installed manually -->
+    <script is:inline type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "96bac0140b8448ea961e45568fbb0d51"}'></script>
   </head>
 
   <body class="min-h-screen bg-[rgb(var(--surface))] text-[rgb(var(--text))] antialiased">
@@ -57,8 +53,8 @@ const {
         <div class="flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
           <p>© {new Date().getFullYear()} Wychwood Partners. All rights reserved.</p>
           <div class="flex gap-4">
-            <a class="hover:text-[rgb(var(--text))]" href="/privacy">Privacy</a>
-            <a class="hover:text-[rgb(var(--text))]" href="/contact">Contact</a>
+            <a class="hover:text-[rgb(var(--text))]" href="/privacy/">Privacy</a>
+            <a class="hover:text-[rgb(var(--text))]" href="/contact/">Contact</a>
           </div>
         </div>
       </div>

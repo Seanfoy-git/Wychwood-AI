@@ -119,6 +119,16 @@ deployed on Vercel. Static-first, no backend.
   `https://wychwood-partners.com/#org` and `.../#sean-foy`. Keep them
   consistent across every file that emits JSON-LD
 - Redirects live in both `astro.config.mjs` and `vercel.json`
+- `vercel.json` sets `trailingSlash: true`, so `/about` 308s to `/about/`.
+  Every internal link must end in `/`. A link without it costs a redirect
+  and shows up in the Ahrefs audit
+- The `#org` node is typed `Organization`, not `ProfessionalService`.
+  ProfessionalService is a LocalBusiness subtype and Google then demands a
+  street address. Services sit under `hasOfferCatalog`
+- Analytics is Cloudflare Web Analytics (cookieless), added November 2026.
+  The domain is DNS-only on Cloudflare, so automatic injection cannot work
+  and the beacon sits in `BaseLayout.astro`. The old Plausible tag is dead
+  (trial lapsed May 2026, site deleted October). Do not restore it
 
 Design tokens are CSS custom properties: brand-anchor, brand-accent, surface,
 surface-elevated, surface-subtle, border, text, text-muted.
