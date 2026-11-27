@@ -79,7 +79,9 @@ disagrees with this file, it wins.
 
 - Amazon Devices and Enjoy Technology may be named
 - **Shift Technologies may be named factually, role and scope only.** No
-  claims of personal credit for outcomes. There is live litigation
+  claims of personal credit for outcomes. There is live litigation. That
+  means no $85M to $700M revenue line anywhere: not on /about, not in the
+  AutoDirect case study, not in `public/llms-full.txt`. Removed November 2026
 - Case studies are anonymised
 - Never present a figure Sean cannot stand behind as his result. A number
   spanning years he was not there for is borrowed credit and will be read as
@@ -108,8 +110,19 @@ skill. Hard rules, non-negotiable:
 Astro, Tailwind v4 via `@tailwindcss/vite`, MDX content collections,
 deployed on Vercel. Static-first, no backend.
 
-- `BaseLayout.astro` shell, `InsightLayout.astro`, `FrameworkLayout.astro`
-- Collections: `insights`, `frameworks`, `case-studies` (`src/content/config.ts`)
+- `BaseLayout.astro` shell, `InsightLayout.astro`
+- Collections: `insights`, `frameworks`, `case-studies` (`src/content/config.ts`).
+  `frameworks` has no pages of its own since November 2026: its two
+  entries render inside /services/operational-systems/ and
+  /services/leadership-cadence/
+- Retired November 2026 (crawled but not indexed by Google, or duplicates),
+  each 301'd in both redirect files: /frameworks/* to the matching
+  /services/ page, forecasting-discipline to /services/forecasting-frameworks/
+  (its text duplicated /insights/cash-after-raise/), crisis-operations-
+  restructuring to /case-studies/, execution-discipline and q2-plans-die to
+  /services/leadership-cadence/, board-pack-diagnostic to
+  /insights/metric-disagreement/, founder-bottleneck to /fractional-coo/.
+  Recoverable from git history if any of it is wanted back
 - `case-studies` has an optional `order` field controlling display order.
   Index sorts on it, falling back to publishDate
 - Insights index tie-breaks on title, because nine posts share a date
@@ -156,8 +169,8 @@ Open, needing Sean:
 - Pin the paid diagnostic to one duration. "Two to four weeks, fixed fee"
   contradicts itself
 - Client quotes. The site carries no other person's voice anywhere
-- What happens to `/frameworks`, which is three pages built on the layers the
-  homepage no longer uses
+- ~~What happens to `/frameworks`~~ Settled November 2026: folded into the
+  services pages, see §8
 
 ## 10. Working documents
 

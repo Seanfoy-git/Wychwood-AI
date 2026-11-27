@@ -3,17 +3,17 @@
   "redirects": [
     {
       "source": "/concepts/",
-      "destination": "/frameworks/",
+      "destination": "/services/",
       "permanent": true
     },
     {
       "source": "/concepts/operational-context-layer",
-      "destination": "/frameworks/operating-system/",
+      "destination": "/services/operational-systems/",
       "permanent": true
     },
     {
       "source": "/concepts/operational-context-layer/",
-      "destination": "/frameworks/operating-system/",
+      "destination": "/services/operational-systems/",
       "permanent": true
     },
     {
@@ -83,12 +83,57 @@
     },
     {
       "source": "/concepts",
-      "destination": "/frameworks/",
+      "destination": "/services/",
       "permanent": true
     },
     {
       "source": "/frameworks/operating-system",
-      "destination": "/frameworks/operating-system/",
+      "destination": "/services/operational-systems/",
+      "permanent": true
+    },
+    {
+      "source": "/frameworks/",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/frameworks/operating-system/",
+      "destination": "/services/operational-systems/",
+      "permanent": true
+    },
+    {
+      "source": "/frameworks/leadership-cadence/",
+      "destination": "/services/leadership-cadence/",
+      "permanent": true
+    },
+    {
+      "source": "/frameworks/forecasting-discipline/",
+      "destination": "/services/forecasting-frameworks/",
+      "permanent": true
+    },
+    {
+      "source": "/case-studies/crisis-operations-restructuring/",
+      "destination": "/case-studies/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/execution-discipline/",
+      "destination": "/services/leadership-cadence/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/q2-plans-die/",
+      "destination": "/services/leadership-cadence/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/board-pack-diagnostic/",
+      "destination": "/insights/metric-disagreement/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/founder-bottleneck/",
+      "destination": "/fractional-coo/",
       "permanent": true
     }
   ]

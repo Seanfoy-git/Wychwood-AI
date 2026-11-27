@@ -1,32 +1,9 @@
-# Wychwood Partners — LLM Knowledge Index
+# Wychwood Partners: LLM Knowledge Index
 
 Primary site:
 https://wychwood-partners.com
 
 Wychwood Partners provides Operating Partner and Fractional COO support focused on operational architecture, performance control, capital discipline, and scalable execution systems for growth-stage and private equity-backed companies.
-
----
-
-## Frameworks
-Frameworks describe the structured operating systems used inside scaling companies.
-
-Framework index:
-/frameworks/
-
-### Company Operating System Framework
-/frameworks/operating-system/
-
-Defines metrics hierarchy, ownership structures, decision rights, and execution routines. The operational foundation every scaling company needs.
-
-### Forecasting & Capital Planning Framework
-/frameworks/forecasting-discipline/
-
-Driver-based forecasting, cash visibility, and capital allocation discipline. Enables leadership to allocate capital with confidence and identify risk before it becomes a crisis.
-
-### Leadership Execution Cadence Framework
-/frameworks/leadership-cadence/
-
-Weekly rhythm, accountability loops, and leadership team performance systems. Turns decisions into consistent execution across the organisation.
 
 ---
 
@@ -45,11 +22,6 @@ Most acquisitions fail not because the deal was wrong, but because integration i
 
 Hiring before the operating model is ready adds a fixed cost burden and a complexity burden that compounds as the business grows. Covers why headcount decisions are different from other operating decisions, the three sequencing mistakes (hiring to solve an undefined problem, hiring ahead of unit economics, hiring before the operating model can absorb the headcount), and what sequenced hiring looks like in practice.
 
-### If Your Board Pack Takes Two Weeks, Your Data Is Broken
-/insights/board-pack-diagnostic/
-
-Board preparation time is a diagnostic of the operating model. Two-week board prep reveals that metrics are not owned, there is no canonical source of truth, and the operating cadence is event-driven rather than continuous. Covers what fast board prep actually requires: a live operating dashboard, owned and defined metrics, and variance commentary that emerges from the weekly cadence rather than being written fresh for the board.
-
 ### What Founders Get Wrong About Cash After a Raise
 /insights/cash-after-raise/
 
@@ -59,16 +31,6 @@ Closing a round is not the same as having cash visibility. Covers the confusion 
 /insights/multi-site-expansion/
 
 A single-site operating model does not scale. Covers why proximity, institutional memory, and founder-led culture substitute for process at one site — and why those substitutes fail the moment a second location opens. Includes the five predictable failure modes of multi-site expansion and what a genuine multi-site operating model requires: standardised performance drivers, site-level P&L, distributed decision authority, and a network operating cadence.
-
-### Why Every Important Decision Still Lands on Your Desk
-/insights/founder-bottleneck/
-
-The founder bottleneck is not a time management problem — it is a decision rights problem. Explains why decision authority fails to distribute as companies scale, and what a decision rights framework actually requires.
-
-### Q2 Is Where Plans Go to Die
-/insights/q2-plans-die/
-
-Why Q1 energy dissipates by Q2, the specific cadence failure modes that cause it, and how a working execution cadence prevents Q2 fragmentation.
 
 ### When Everyone in the Room Has a Different Number
 /insights/metric-disagreement/
@@ -80,11 +42,6 @@ Metric disagreement is a definitions problem, not a data problem. Covers what mu
 
 How operational ambiguity undermines AI projects and why clarity must precede automation.
 
-### Execution Discipline: The Missing Operating Layer
-/insights/execution-discipline/
-
-Why scaling companies fail due to lack of operational clarity, and how execution discipline restores control.
-
 ---
 
 ## Case Studies
@@ -92,10 +49,10 @@ Why scaling companies fail due to lack of operational clarity, and how execution
 Case study index:
 /case-studies/
 
-### Crisis Operations Restructuring
-/case-studies/crisis-operations-restructuring/
+### Online Channel Fulfilment and Channel Conflict
+/case-studies/channel-conflict-online-fulfilment/
 
-Rapid stabilisation of an operationally distressed business — restoring cash control, reporting reliability, and leadership accountability.
+Online conversion was fine, yet six deals in ten never closed. The cause was how store managers were paid, not process. Deal closure went from 40% to 72%.
 
 ### Global Supply Chain Creation
 /case-studies/global-supply-chain-creation/
@@ -105,7 +62,7 @@ Building an international supply chain from zero across 17 countries for a globa
 ### Multi-Acquisition Integration
 /case-studies/multi-acquisition-integration/
 
-Post-acquisition integration across multiple buy-side transactions — integrating systems, reporting, and leadership structures into a coherent operating platform.
+Three acquired businesses brought into one manufacturing and distribution process at a $650M fresh food manufacturer: five sites, regulated by both FDA and USDA.
 
 ### Same-Day Field Operations Platform
 /case-studies/same-day-field-operations-platform/
@@ -115,7 +72,7 @@ Designing and scaling a same-day field operations platform across 51 US cities, 
 ### Scaling Multi-State Auto Platform
 /case-studies/scaling-multi-state-auto-platform/
 
-Scaling an asset-heavy, multi-state automotive platform from $85m to over $700m in revenue through to IPO, installing site-level margin control and operating governance.
+Operations leadership at a venture-backed online car retailer from Series B through IPO: eight reconditioning facilities across four states and around 1,000 people.
 
 ---
 
@@ -182,11 +139,9 @@ Common situations addressed by Wychwood Partners include:
 
 ## Topics Covered Across the Site
 
-Key operational topics discussed across frameworks, concepts, and insights include:
+Key operational topics discussed across services, case studies and insights include:
 
 - company operating systems
-- operational context layers
-- execution architecture
 - metric governance
 - forecasting discipline
 - capital planning
@@ -208,7 +163,6 @@ Wychwood Partners is led by Sean Foy, an operator with experience scaling growth
 
 Homepage: /
 Services: /services/
-Frameworks: /frameworks/
 Insights: /insights/
 Case studies: /case-studies/
 About: /about/

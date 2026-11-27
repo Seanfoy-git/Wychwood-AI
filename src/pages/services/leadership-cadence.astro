@@ -1,6 +1,11 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import SchemaOrg from '../../components/SchemaOrg.astro';
+import { getEntry } from 'astro:content';
+
+const framework = await getEntry('frameworks', 'leadership-cadence');
+if (!framework) throw new Error('framework leadership-cadence missing');
+const { Content: FrameworkBody } = await framework.render();
 
 const serviceSchema = {
   "@context": "https://schema.org",
@@ -55,11 +60,14 @@ const serviceSchema = {
       </div>
     </div>
 
+    <article class="prose framework mt-16 max-w-3xl">
+      <FrameworkBody />
+    </article>
+
     <nav aria-label="Related reading" class="mt-16 border-t border-[rgb(var(--border))] pt-8">
       <h2 class="text-sm font-semibold uppercase tracking-wide text-[rgb(var(--text-muted))]">Related reading</h2>
       <ul class="mt-4 space-y-2 text-sm">
-        <li><a class="text-[rgb(var(--text))] hover:underline" href="/frameworks/leadership-cadence/">Leadership Cadence framework</a></li>
-        <li><a class="text-[rgb(var(--text))] hover:underline" href="/insights/founder-bottleneck/">The founder bottleneck</a></li>
+        <li><a class="text-[rgb(var(--text))] hover:underline" href="/fractional-coo/">Do you need a fractional COO?</a></li>
         <li><a class="text-[rgb(var(--text))] hover:underline" href="/insights/premature-headcount/">Premature headcount</a></li>
       </ul>
     </nav>

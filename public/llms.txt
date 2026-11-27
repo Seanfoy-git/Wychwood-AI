@@ -10,37 +10,19 @@ Wychwood Partners provides Operating Partner and Fractional COO support for grow
 
 Explains what a fractional COO is and does, the signs a scaling company needs one, when to bring one in, and how fractional, interim, and full-time COO support compare.
 
-## Frameworks
-Frameworks describe the structured operating systems used inside scaling companies.
-
-- /frameworks/
-- /frameworks/operating-system/
-- /frameworks/forecasting-discipline/
-- /frameworks/leadership-cadence/
-
-Frameworks address:
-- company operating system design
-- forecasting and capital planning discipline
-- leadership execution cadence
-- operational clarity and metric governance
-
 ## Insights
 - /insights/
 - /insights/acquisition-first-100-days/
 - /insights/premature-headcount/
-- /insights/board-pack-diagnostic/
 - /insights/cash-after-raise/
 - /insights/multi-site-expansion/
-- /insights/founder-bottleneck/
-- /insights/q2-plans-die/
 - /insights/metric-disagreement/
 - /insights/why-ai-initiatives-fail/
-- /insights/execution-discipline/
 - /insights/learning-without-drift/
 
 ## Case Studies
 - /case-studies/
-- /case-studies/crisis-operations-restructuring/
+- /case-studies/channel-conflict-online-fulfilment/
 - /case-studies/global-supply-chain-creation/
 - /case-studies/multi-acquisition-integration/
 - /case-studies/same-day-field-operations-platform/
@@ -63,8 +45,6 @@ Frameworks address:
 Key topics discussed across the site include:
 
 - company operating systems
-- operational context layers
-- execution architecture
 - forecasting discipline
 - capital planning
 - leadership execution cadence
